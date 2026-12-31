@@ -1,0 +1,89 @@
+Copyright (c) 2020-2027 Ilija Ruzic. All rights reserved.
+
+END-USER LICENSE AGREEMENT
+
+This End-User License Agreement ("Agreement") is a legal agreement between
+you ("User") and Ilija Ruzic ("Author") for the use of Stock
+("Software").
+
+By viewing, downloading, or otherwise using the Software, you agree to be
+bound by the terms of this Agreement.
+
+1. GRANT OF LICENSE
+
+The Author grants you a non-exclusive, non-transferable, limited license
+to:
+
+- view the source code of the Software published in this repository;
+- use the demo of the Software at stock.ilijaruzic.rs/demo for personal,
+  non-commercial purposes.
+
+1.1 DEMO DATA
+
+The Software works on simulated prices of made-up companies. Nothing it
+shows is market data, investment advice, or a recommendation to buy or
+sell anything.
+
+2. RESTRICTIONS
+
+You may not:
+
+a) Copy, redistribute, sell, rent, lease, sublicense, or lend the
+   Software to any third party;
+
+b) Modify or create derivative works of the Software;
+
+c) Run, host, or deploy the Software or any part of it, except the demo
+   provided by the Author;
+
+d) Remove or alter any proprietary notices or labels on the Software;
+
+e) Use the Software in a manner that falsely implies endorsement,
+   affiliation, or official status from the Author;
+
+f) Use the Software for any unlawful purpose.
+
+3. INTELLECTUAL PROPERTY
+
+The Software and all copies thereof are proprietary to the Author and
+title thereto remains with the Author. This includes its source code,
+design, and text. Publishing the source code does not grant any rights
+in it. All rights in the Software not specifically granted in this
+Agreement are reserved to the Author.
+
+4. DISCLAIMER OF WARRANTIES
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+THE AUTHOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE OR
+UNINTERRUPTED.
+
+5. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN
+CONNECTION WITH THIS AGREEMENT OR THE USE OF THE SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. NOTHING IN THIS AGREEMENT
+LIMITS LIABILITY THAT CANNOT BE LIMITED UNDER APPLICABLE LAW.
+
+6. TERMINATION
+
+This Agreement is effective until terminated. It will terminate
+automatically if you fail to comply with any term of this Agreement.
+
+Upon termination, you must cease use of the Software and delete all
+copies of it in your possession.
+
+7. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with
+the laws of the Republic of Serbia, without regard to conflict of law
+principles. This does not take away any rights you have under the
+mandatory consumer protection laws of the country where you live.
+
+8. CONTACT
+
+If you have questions regarding this Agreement, please contact:
+
+contact@ilijaruzic.rs
